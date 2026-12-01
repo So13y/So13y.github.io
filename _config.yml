@@ -1,19 +1,20 @@
 # Basic Information 
-title: WEN, Shing Yeung
-position: COSC + MATH @ HKUST '29
+title: Shing Yeung Wen
+position: BSc in CS & Math @ HKUST '29
 affiliation: Hong Kong University of Science and Technology
+affiliation_link: https://hkust.edu.hk/
 email: sywenaa@connect.ust.hk
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Shing Yeung Wen, HKUST, Theoretical Computer Science, Approximation Algorithms, Computational Geometry, Algorithmic Game Theory, Combinatorial Optimization
+description: Shing Yeung Wen — Undergraduate in Computer Science and Mathematics at HKUST. Research in theoretical computer science, computational geometry, approximation algorithms, and algorithmic game theory.
+canonical: https://so13y.github.io/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
 # google_scholar: https://scholar.google.com/
-# cv_link: assets/files/curriculum_vitae.pdf
+cv_link: ./assets/files/curriculum_vitae.pdf
 github_link: https://github.com/So13y
 linkedin: https://www.linkedin.com/in/shing-yeung-marcus-wen-b7610736a/
 # twitter: https://twitter.com/

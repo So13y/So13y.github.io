@@ -11,3 +11,5 @@ gem "base64", "~> 0.3.0"
 gem "bigdecimal", "~> 4.1"
 
 gem "rexml", "~> 3.4"
+
+gem "cgi"
