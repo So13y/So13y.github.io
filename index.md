@@ -4,50 +4,63 @@ layout: homepage
 
 ## About Me
 
-I am a second-year undergraduate student at the Hong Kong University of Science and Technology (HKUST), double majoring in Computer Science and Mathematics (expected May 2029). My work focuses on Theoretical Computer Science—particularly computational geometry, algorithmic game theory, approximation and randomized algorithms, and combinatorial optimization.
+I am a second-year undergraduate student at the Hong Kong University of Science and Technology (HKUST), double majoring in Computer Science and Mathematics (expected May 2029). My research focuses on Theoretical Computer Science—specifically approximation and randomized algorithms, computational geometry, algorithmic game theory, and combinatorial optimization.
 
-Currently, I work on benchmarking trajectory stream simplification algorithms under the supervision of Prof. Siu Wing Cheng, and pursue a research-oriented independent study in algorithmic game theory under Prof. Yaonan Jin.
-
-Outside research, I enjoy *Arcaea* and *Counter-Strike 2*. You can view my [CV](./assets/files/curriculum_vitae.pdf) here.
+Currently, I work under [Prof. Siu Wing Cheng](https://www.cse.ust.hk/faculty/scheng/) on benchmarking high-dimensional trajectory stream simplification algorithms, and pursue a research-oriented independent study in algorithmic game theory with [Prof. Yaonan Jin](https://yj10027.github.io/). You can view my [CV (PDF)](./assets/files/curriculum_vitae.pdf).
 
 ## Research Interests
 
 - **Algorithms & Optimization:** Approximation Algorithms, Computational Geometry, Streaming & Randomized Algorithms, Combinatorial Optimization
 - **Algorithmic Game Theory:** Mechanism Design, Equilibrium Analysis
 
-## Research & Teaching Experience
+## Experience
 
-- **Undergraduate Research Assistant (UROP), HKUST** — *Fall 2026 – Present*
+- **Incoming Undergraduate Teaching Assistant (COMP 3711) — HKUST** *(Spring 2027)*
 
-  Advisor: Prof. Siu Wing Cheng. Supporting research on *Simplification of Trajectory Streams in High Dimensions* under continuous Fréchet distance by benchmarking the group's trajectory-stream simplification algorithms against established baselines (such as DOTS and SQUISH-E) on continuous Fréchet error and runtime across multi-dimensional datasets.
+  Selected as a Year 2 undergraduate to TA HKUST's core algorithms course (*COMP3711 - Design and Analysis of Algorithms*, following an A+ / 1st-place finish in COMP 3711H). Leading weekly tutorials, designing course assignments, and holding Q&A sessions on algorithm design and proof techniques.
 
-- **Independent Study in Algorithmic Game Theory (COMP 4971C), HKUST** — *Fall 2026 – Present*
+- **Undergraduate Research Assistant (UROP) — HKUST** *(Fall 2026 – Present)*
 
-  Advisor: Prof. Yaonan Jin. A research-oriented independent study combining graduate-level foundations (Stanford CS364A: Myerson's lemma, VCG, smoothness/PoA, potential games, no-regret learning, and equilibrium complexity) with regular reading and analysis of research papers in algorithmic game theory and mechanism design.
+  Supervised by [Prof. Siu Wing Cheng](https://www.cse.ust.hk/faculty/scheng/). Supporting research on *Simplification of Trajectory Streams in High Dimensions* under continuous Fréchet distance—benchmarking the group's streaming simplification algorithms against established baselines (DOTS, SQUISH-E) on continuous Fréchet error and runtime across multi-dimensional datasets ([GitHub Repository](https://github.com/Traj-Stream-Sim/Trajectory-Stream-Simplification-in-High-Dimensions)).
 
-- **Undergraduate Teaching Assistant (UGTA), HKUST** — *Fall 2026*
+- **Independent Study in Algorithmic Game Theory (COMP 4971C) — HKUST** *(Fall 2026 – Present)*
 
-  Assisted undergraduate students with programming and data structures at the CSE Programming Common (Room 4221).
+  Supervised by [Prof. Yaonan Jin](https://yj10027.github.io/). Research-oriented independent study combining graduate-level foundations (Stanford CS364A: Myerson's lemma, VCG, smoothness/PoA, potential games, no-regret learning, and equilibrium complexity) with regular reading and analysis of research papers in algorithmic game theory and mechanism design.
 
-## Study Plan and Coursework
+- **Undergraduate Teaching Assistant (Programming Common) — HKUST** *(Fall 2026)*
 
-**Fall 2026 (22 credits — In Progress):**
-- COMP 5713 — Computational Geometry *(PG)*
-- MATH 5411 — Advanced Probability Theory I *(PG)*
-- COMP 4971C — Independent Work: Algorithmic Game Theory *(CS364A)*
-- MATH 2131 — Honors in Linear and Abstract Algebra I
-- MATH 2024 — Honors Multivariable Calculus
-- COMP 2012 — Object-Oriented Programming and Data Structures
-- UROP 1100T — Undergraduate Research Opportunities Series 1
+  Guiding undergraduate students through C++/Python debugging, programming assignments, and core data structures during weekly lab and office hours at the CSE Programming Common (Room 4221).
 
+## Education
 
-**Notable Completed Coursework:**
-- COMP 3711H — Honors Design and Analysis of Algorithms (**A+**, ranked 1st)
-- COMP 2711H — Honors Discrete Mathematical Tools for Computer Science (**A**)
-- COMP 2011 — Programming with C++ (**A+**)
+- **The Hong Kong University of Science and Technology (HKUST)** *(Sep 2025 – May 2029)*
 
-## Honors & Competitions
+  BSc in Computer Science & BSc in Mathematics (Double Major) · CGA 3.895 / 4.30
 
-- **IMC Prosperity 4 (2026):** Ranked **9th globally** in Manual Trading (Final Phase) and Top 500 of 12,600+ teams worldwide in Phase 1.
-- **University Scholarship:** HKUST (Fall 2025, Winter 2026, Spring 2026, Summer 2026).
-- **Dean's List:** HKUST (All semesters: Fall 2025, Spring 2026).
+<details open style="margin-top: 0.6rem; margin-bottom: 0.6rem;">
+  <summary style="cursor: pointer;"><strong>Fall 2026 Courses (7 · 22 credits)</strong></summary>
+  <ul style="margin-top: 0.4rem;">
+    <li><strong>COMP 5713</strong> — Computational Geometry (PG · In Progress)</li>
+    <li><strong>MATH 5411</strong> — Advanced Probability Theory I (PG · In Progress)</li>
+    <li><strong>COMP 4971C</strong> — Independent Work: Algorithmic Game Theory (In Progress)</li>
+    <li><strong>MATH 2131</strong> — Honors in Linear and Abstract Algebra I (In Progress)</li>
+    <li><strong>MATH 2024</strong> — Honors Multivariable Calculus (In Progress)</li>
+    <li><strong>COMP 2012</strong> — Object-Oriented Programming and Data Structures (In Progress)</li>
+    <li><strong>UROP 1100T</strong> — Undergraduate Research Opportunities Series 1 (In Progress)</li>
+  </ul>
+</details>
+
+<details open style="margin-top: 0.4rem; margin-bottom: 0.8rem;">
+  <summary style="cursor: pointer;"><strong>Notable Completed Courses (3)</strong></summary>
+  <ul style="margin-top: 0.4rem;">
+    <li><strong>COMP 3711H</strong> — Honors Design and Analysis of Algorithms (Spring 2026 · <strong>A+</strong>, ranked 1st)</li>
+    <li><strong>COMP 2711H</strong> — Honors Discrete Mathematical Tools for Computer Science (Fall 2025 · <strong>A</strong>)</li>
+    <li><strong>COMP 2011</strong> — Programming with C++ (Spring 2026 · <strong>A+</strong>)</li>
+  </ul>
+</details>
+
+## Scholarships & Honors
+
+- **IMC Prosperity 4** — Ranked 9th globally in Manual Trading (Final Phase); Top 500 of 12,600+ teams worldwide in Phase 1 *(2026)*
+- **University Scholarship** — HKUST (Fall, Winter, Spring, Summer) *(2025 – 2026)*
+- **Dean's List** — HKUST (All semesters: Fall 2025, Spring 2026) *(2025 – 2026)*
