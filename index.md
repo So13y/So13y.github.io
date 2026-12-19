@@ -6,7 +6,7 @@ layout: homepage
 
 I am a second-year undergraduate at the Hong Kong University of Science and Technology (HKUST), double majoring in Computer Science and Mathematics (expected May 2029). I am mainly interested in theoretical computer science, including approximation and randomized algorithms, computational geometry, algorithmic game theory, and combinatorial optimization.
 
-Right now, I work with [Prof. Siu Wing Cheng](https://www.cse.ust.hk/faculty/scheng/) on benchmarking trajectory stream simplification algorithms, and do an independent study in algorithmic game theory with [Prof. Yaonan Jin](https://yj10027.github.io/). You can view my [CV (PDF)](./assets/files/curriculum_vitae.pdf) here.
+Right now, I work with [Prof. Siu Wing Cheng](https://www.cse.ust.hk/faculty/scheng/) on benchmarking trajectory stream simplification algorithms, and do an independent study in algorithmic game theory with [Prof. Yaonan Jin](https://yj10027.github.io/). You can view my [CV (PDF)](./assets/files/curriculum_vitae.pdf?v=20261219) here.
 
 I am looking for upcoming research opportunities in TCS and probability theory. If you are a student with similar interests, feel free to email me to share thoughts or talk about papers.
 
