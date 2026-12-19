@@ -42,8 +42,8 @@ I am looking for upcoming research opportunities in TCS and probability theory. 
 <details open style="margin-top: 0.6rem; margin-bottom: 0.6rem;">
   <summary style="cursor: pointer;"><strong>Fall 2026 Courses (7 · 22 credits)</strong></summary>
   <ul style="margin-top: 0.4rem;">
-    <li><strong>COMP 5713</strong>: Computational Geometry (PG, <strong>A</strong>)</li>
-    <li><strong>MATH 5411</strong>: Advanced Probability Theory I (PG, <strong>A</strong>)</li>
+    <li><strong>COMP 5713</strong>: Computational Geometry (<em>PG</em>, <strong>A</strong>)</li>
+    <li><strong>MATH 5411</strong>: Advanced Probability Theory I (<em>PG</em>, <strong>A</strong>)</li>
     <li><strong>COMP 4971C</strong>: Independent Work: Algorithmic Game Theory (In Progress)</li>
     <li><strong>MATH 2131</strong>: Honors in Linear and Abstract Algebra I (<strong>A</strong>, supremum of A)</li>
     <li><strong>MATH 2024</strong>: Honors Multivariable Calculus (In Progress)</li>
