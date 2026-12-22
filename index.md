@@ -6,7 +6,7 @@ layout: homepage
 
 I am a second-year undergraduate at the Hong Kong University of Science and Technology (HKUST), double majoring in Computer Science and Mathematics (expected May 2029). I am mainly interested in theoretical computer science, including approximation and randomized algorithms, computational geometry, algorithmic game theory, and combinatorial optimization.
 
-Right now, I work with [Prof. Siu Wing Cheng](https://www.cse.ust.hk/faculty/scheng/) on benchmarking trajectory stream simplification algorithms, and do an independent study in algorithmic game theory with [Prof. Yaonan Jin](https://yj10027.github.io/). You can view my [CV (PDF)](./assets/files/curriculum_vitae.pdf?v=20261219) here.
+Right now, I work with [Prof. Siu Wing Cheng](https://www.cse.ust.hk/faculty/scheng/) on benchmarking trajectory stream simplification algorithms, and do an independent study in algorithmic game theory with [Prof. Yaonan Jin](https://yj10027.github.io/). You can view my [CV (PDF)](./assets/files/curriculum_vitae.pdf?v=20261222) here.
 
 I am looking for upcoming research opportunities in TCS and probability theory. If you are a student with similar interests, feel free to email me to share thoughts or talk about papers.
 
@@ -37,24 +37,14 @@ I am looking for upcoming research opportunities in TCS and probability theory. 
 
 - **The Hong Kong University of Science and Technology (HKUST)** *(Sep 2025 – May 2029)*
 
-  BSc in Computer Science & BSc in Mathematics (Double Major) · CGA 3.895 / 4.30
+  BSc in Computer Science & BSc in Mathematics (Double Major) · CGA 3.931 / 4.30
 
-<details open style="margin-top: 0.6rem; margin-bottom: 0.6rem;">
-  <summary style="cursor: pointer;"><strong>Fall 2026 Courses (7 · 22 credits)</strong></summary>
+<details open style="margin-top: 0.6rem; margin-bottom: 0.8rem;">
+  <summary style="cursor: pointer;"><strong>Notable Completed Courses (6)</strong></summary>
   <ul style="margin-top: 0.4rem;">
-    <li><strong>COMP 5713</strong>: Computational Geometry (<em>PG</em>, <strong>A</strong>)</li>
-    <li><strong>MATH 5411</strong>: Advanced Probability Theory I (<em>PG</em>, <strong>A</strong>)</li>
-    <li><strong>COMP 4971C</strong>: Independent Work: Algorithmic Game Theory (In Progress)</li>
-    <li><strong>MATH 2131</strong>: Honors in Linear and Abstract Algebra I (<strong>A</strong>, supremum of A)</li>
-    <li><strong>MATH 2024</strong>: Honors Multivariable Calculus (In Progress)</li>
-    <li><strong>COMP 2012</strong>: Object-Oriented Programming and Data Structures (In Progress)</li>
-    <li><strong>UROP 1100T</strong>: Undergraduate Research Opportunities Series 1 (In Progress)</li>
-  </ul>
-</details>
-
-<details open style="margin-top: 0.4rem; margin-bottom: 0.8rem;">
-  <summary style="cursor: pointer;"><strong>Notable Completed Courses (3)</strong></summary>
-  <ul style="margin-top: 0.4rem;">
+    <li><strong>COMP 5713</strong>: Computational Geometry (Fall 2026, <em>PG</em>, <strong>A</strong>)</li>
+    <li><strong>MATH 5411</strong>: Advanced Probability Theory I (Fall 2026, <em>PG</em>, <strong>A</strong>)</li>
+    <li><strong>MATH 2131</strong>: Honors in Linear and Abstract Algebra I (Fall 2026, <strong>A</strong>, supremum of A)</li>
     <li><strong>COMP 3711H</strong>: Honors Design and Analysis of Algorithms (Spring 2026, <strong>A+</strong>, ranked 1st)</li>
     <li><strong>COMP 2711H</strong>: Honors Discrete Mathematical Tools for Computer Science (Fall 2025, <strong>A</strong>)</li>
     <li><strong>COMP 2011</strong>: Programming with C++ (Spring 2026, <strong>A+</strong>)</li>
